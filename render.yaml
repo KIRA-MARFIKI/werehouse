@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: werehouse-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: KEPALA_DAPUR_ID
+        sync: false
+      - key: KEPALA_DAPUR_EMAIL
+        sync: false
+      - key: KEPALA_DAPUR_PASSWORD
+        sync: false
+      - key: KEPALA_DAPUR_PIN
+        sync: false
+      - key: FRONTEND_URL
+        sync: false

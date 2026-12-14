@@ -1,5 +1,5 @@
 import dotenv from 'dotenv';
-import { seedKepalaDapur } from '../api/utils/db.js';
+import { seedKepalaDapur } from '../lib/db.js';
 
 dotenv.config({ quiet: true });
 
